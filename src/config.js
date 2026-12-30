@@ -1,8 +1,7 @@
 // ===== EDITE AQUI =====
-export const LINK_CHECKOUT_KIWIFY = '[LINK_CHECKOUT_KIWIFY]'
+export const LINK_CHECKOUT_CAKTO = '[https://pay.cakto.com.br/uidvs4v_1590216]'
 export const PRECO = 'R$ 9,90'
-export const EMAIL_SUPORTE = '[SEU_EMAIL_DE_SUPORTE]'
-
+export const EMAIL_SUPORTE = '[bodyfull44@gmail.com]'
 // Coloque os arquivos em public/images e informe o caminho, ex.: '/images/capa.jpg'
 export const IMAGEM_CAPA = '/images/capa.png'
 export const PAGINAS = [

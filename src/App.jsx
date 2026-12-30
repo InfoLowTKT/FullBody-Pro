@@ -113,7 +113,7 @@ export default function App() {
       <footer className="wrap">
         <b>FULLBODY PRO</b>
         <p>Produto digital (e-book em PDF). Nenhum item físico é enviado.</p>
-        <p>Suporte: {EMAIL_SUPORTE}</p>
+        <p>Suporte: {bodyfull44@gmail.com}</p>
         <p>Conteúdo educativo. Não substitui a avaliação e o acompanhamento de um profissional habilitado.</p>
         <p>© {new Date().getFullYear()} FULLBODY PRO. Todos os direitos reservados. Proibida a reprodução ou distribuição sem autorização.</p>
       </footer>
