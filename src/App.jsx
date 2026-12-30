@@ -1,4 +1,4 @@
-import { LINK_CHECKOUT_KIWIFY as LINK, PRECO, EMAIL_SUPORTE, IMAGEM_CAPA, PAGINAS } from './config.js'
+import { LINK_CHECKOUT_CAKTO as LINK, PRECO, EMAIL_SUPORTE, IMAGEM_CAPA, PAGINAS } from './config.js'
 import { conteudos, publico, perguntas } from './content.js'
 
 const icones = {
@@ -113,7 +113,7 @@ export default function App() {
       <footer className="wrap">
         <b>FULLBODY PRO</b>
         <p>Produto digital (e-book em PDF). Nenhum item físico é enviado.</p>
-        <p>Suporte: {bodyfull44@gmail.com}</p>
+        <p>Suporte: 'bodyfull44@gmail.com'</p>
         <p>Conteúdo educativo. Não substitui a avaliação e o acompanhamento de um profissional habilitado.</p>
         <p>© {new Date().getFullYear()} FULLBODY PRO. Todos os direitos reservados. Proibida a reprodução ou distribuição sem autorização.</p>
       </footer>
